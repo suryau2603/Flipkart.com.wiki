@@ -3,8 +3,7 @@ In this topic you will learn how to get started with Flipkart. Here are the key 
 1. [What is Flipkart](#what-is-flipkart)
 2. [How to create Flipkart account using Chrome web browser](#how-to-create-flipkart-account-using-chrome-web-browser)
 3. [How to order a mobile phone under 10,000 INR on Flipkart](#how-to-order-a-mobile-phone-under-10000-inr-on-flipkart)
-4. [How to complete the payment]
-5. [How to track order status]
+4. [How to complete the payment](#how-to-complete-the-payment)
 
 ## What is Flipkart
 Flipkart is a e-commerce company that operates an online marketplace for a wide range of products, including electronics, clothing, home goods, and more.
@@ -13,7 +12,7 @@ Flipkart is a e-commerce company that operates an online marketplace for a wide 
 ### Prerequisites
 You must have an email address or 10-digit mobile number.
 
-### Task 1 - Steps to create Flipkart account
+### Task - Steps to create Flipkart account
 1. Open Google chrome
 2. Navigate to the search bar on the top of the page, search with official url www.flipkart.com
 3. Press enter.
@@ -29,10 +28,15 @@ You must have an email address or 10-digit mobile number.
 7. Enter your 6-digit OTP and click on **Sign Up**.
 
 ## How to order a mobile phone under 10,000 INR on Flipkart
-### Task 1 - Steps to order a mobile
+### Task - Steps to order a mobile
 1. Navigate to search bar on top and enter **mobile under 10000 rupees**
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/mobile%20under%2010k.jpg)
 2. Select mobile and click on **Buy now**
+
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/Buy%20now.jpg)
+
 3.Enter the **Delivery address**, name, mobile number, landmark and more.
 4. Go through the **Order Summary**
+
+## How to complete the payment
+### Task - Steps to complete the payment
