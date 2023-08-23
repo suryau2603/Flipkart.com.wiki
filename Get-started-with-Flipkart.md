@@ -1,4 +1,22 @@
 # Beginner guide on using Flipkart
 In this topic you will learn how to get started with Flipkart. Here are the key features this guide is going to cover.
-1. [What is topic]
+1. [What is Flipkart]
+2. [How to create Flipkart account using Chrome web browser
+3. [How to order a mobile on Flipkart]
+4. [How to complete the payment]
+5. [How to track order status]
 
+## What is Flipkart
+Flipkart is a e-commerce company that operates an online marketplace for a wide range of products, including electronics, clothing, home goods, and more.
+
+## How to create Flipkart account using Chrome web browser
+### Prerequisites
+You must have an email address or 10-digit mobile number.
+
+### Steps to create Flipkart account
+1. Open Google chrome
+2. Navigate to the search bar on the top of the page, search with official url www.flipkart.com
+3. Press enter
+4. Enter your 10-digit mobile number
+
+![](https://github.com/suryau2603/Flipkart.com/blob/main/login_flipkart.jpg)
