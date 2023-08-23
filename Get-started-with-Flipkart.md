@@ -17,6 +17,8 @@ You must have an email address or 10-digit mobile number.
 1. Open Google chrome
 2. Navigate to the search bar on the top of the page, search with official url www.flipkart.com
 3. Press enter
-4. Enter your 10-digit mobile number
+4. Click on **Login** on top right of the page and enter your 10-digit mobile number.
 
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/login_flipkart.jpg)
+
+5. 
