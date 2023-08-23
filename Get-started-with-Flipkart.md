@@ -36,3 +36,7 @@ You must have an email address or 10-digit mobile number.
 
 2. Select mobile and click on **Buy now**
 
+![](https://github.com/suryau2603/Flipkart.com/blob/main/Buy%20now.jpg)
+
+3.Enter the **Delivery address**, name, mobile number, landmark and more.
+4. Go through the **Order Summary**
