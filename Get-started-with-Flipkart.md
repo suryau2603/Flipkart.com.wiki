@@ -34,4 +34,5 @@ You must have an email address or 10-digit mobile number.
 
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/mobile%20under%2010k.jpg)
 
-2. 
+2. Select mobile and click on **Buy now**
+
