@@ -31,4 +31,7 @@ You must have an email address or 10-digit mobile number.
 ## How to order a mobile phone under 10,000 INR on Flipkart
 ### Task 1 - Steps to order a mobile
 1. Navigate to search bar on top and enter **mobile under 10000 rupees**
+
+![](https://github.com/suryau2603/Flipkart.com/blob/main/mobile%20under%2010k.jpg)
+
 2. 
