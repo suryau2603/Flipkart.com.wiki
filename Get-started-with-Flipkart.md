@@ -35,7 +35,10 @@ You must have an email address or 10-digit mobile number.
 3. Enter the **Delivery address**, name, mobile number, landmark and more.
 4. Go through the **Order Summary**
 5. Provide your mail address below the order summary and click on **Continue**
-
+![](https://github.com/suryau2603/Flipkart.com/blob/main/confirm%20mail%20address.jpg)
 ## How to complete the payment
 ### Task - Steps to complete the payment
-1. 
+There are different options for processing payment
+1. In UPI-Unified Payments Interface you can have two options.
+> Phone Pe
+> Your UPI Id 
