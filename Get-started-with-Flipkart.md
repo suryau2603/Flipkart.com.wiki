@@ -40,8 +40,8 @@ You must have an email address or 10-digit mobile number.
 ### Task - Steps to complete the payment
 There are different options for processing payment
 1. In UPI-Unified Payments Interface you can have two options.
-     * Phone Pe
-       
+     * Select UPI option and select the **Phonepe** and click on **Continue**
+       ![](https://github.com/suryau2603/Flipkart.com/blob/main/phonepe.jpg)
      * UPI Id 
 2. In Wallets section you can use Paytm wallet and Phonepe wallet
 3. Credit/Debit/ATM card
