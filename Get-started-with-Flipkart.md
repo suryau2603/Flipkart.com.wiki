@@ -40,5 +40,11 @@ You must have an email address or 10-digit mobile number.
 ### Task - Steps to complete the payment
 There are different options for processing payment
 1. In UPI-Unified Payments Interface you can have two options.
-> Phone Pe
-> Your UPI Id 
+     * Phone Pe
+       
+     * UPI Id 
+2. In Wallets section you can use Paytm wallet and Phonepe wallet
+3. Credit/Debit/ATM card
+4. Net Banking
+5. EMI (Easy Installments)
+6. Cash on Delivery
