@@ -40,11 +40,19 @@ You must have an email address or 10-digit mobile number.
 ### Task - Steps to complete the payment
 There are different options for processing payment
 1. In UPI-Unified Payments Interface you can have two options.
-     * Select UPI option and select the **Phonepe** and click on **Continue**
-       ![](https://github.com/suryau2603/Flipkart.com/blob/main/phonepe.jpg)
-     * UPI Id 
+   * Select UPI option and select the **Phonepe** and click on **Continue**
+     ![](https://github.com/suryau2603/Flipkart.com/blob/main/phonepe.jpg)
+   * Select UPI option and select the **UPI Id** and click on **Continue**
+     * Enter your UPI Id and click **verify** and click on **Pay**
 2. In Wallets section you can use Paytm wallet and Phonepe wallet
 3. Credit/Debit/ATM card
+   * Enter your 16-digit **Card number**, **Validity** and **CVV** and then click on **Pay**.
+   * You will receive an OTP to your registered mobile number.
+   * Enter OTP to verify and complete the payment
 4. Net Banking
+   * You must select the bank
+   * Enter correct details to make a smooth transaction and click on **Pay**
 5. EMI (Easy Installments)
-6. Cash on Delivery
+   * Select months (within how many months you can complete the payment)
+6. Cash on Delivery - You can complete the payment process while delivering the product, either by cash or any payment method available with the customer and delivery executive.
+### **NOTE** - Maintain security according to the RBI guidelines.
