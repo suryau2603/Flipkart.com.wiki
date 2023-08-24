@@ -34,5 +34,8 @@ You must have an email address or 10-digit mobile number.
 
 3. Enter the **Delivery address**, name, mobile number, landmark and more.
 4. Go through the **Order Summary**
+5. Provide your mail address below the order summary and click on **Continue**
+
 ## How to complete the payment
 ### Task - Steps to complete the payment
+1. 
