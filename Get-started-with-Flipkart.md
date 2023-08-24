@@ -17,11 +17,9 @@ You must have an email address or 10-digit mobile number.
 2. Navigate to the search bar on the top of the page, search with official url www.flipkart.com
 3. Press enter.
 4. Place your cursor on **Login** on top right of the page, Click on **Sign Up** in the dropdown.
-
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/sign_up.jpg)
 
-5.Enter your 10-digit mobile number and click on **Continue**.
-
+5. Enter your 10-digit mobile number and click on **Continue**.
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/login_flipkart.jpg)
 
 6. You will receive an One Time Password(OTP).
@@ -32,11 +30,9 @@ You must have an email address or 10-digit mobile number.
 1. Navigate to search bar on top and enter **mobile under 10000 rupees**
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/mobile%20under%2010k.jpg)
 2. Select mobile and click on **Buy now**
-
 ![](https://github.com/suryau2603/Flipkart.com/blob/main/Buy%20now.jpg)
 
-3.Enter the **Delivery address**, name, mobile number, landmark and more.
+3. Enter the **Delivery address**, name, mobile number, landmark and more.
 4. Go through the **Order Summary**
-
 ## How to complete the payment
 ### Task - Steps to complete the payment
